@@ -1185,7 +1185,7 @@
         </location>
         <size>
             <width>239.00</width>
-            <height>1460.00</height>
+            <height>1480.00</height>
         </size>
         <zorder>5</zorder>
         <SQLField>
@@ -1499,6 +1499,14 @@
             <hidden><![CDATA[0]]></hidden>
             <labelColor><![CDATA[{0.921431,0.921453,0.921441,0.754655,sRGBColorSpace}]]></labelColor>
             <uid><![CDATA[0B4F1115-E3A2-473C-AE9C-3B186B7E2889]]></uid>
+        </SQLField>
+        <SQLField>
+            <name><![CDATA[nameType]]></name>
+            <type><![CDATA[ENUM]]></type>
+            <FieldBackgroundColor><![CDATA[{0.921431,0.921453,0.921441,0.754655,sRGBColorSpace}]]></FieldBackgroundColor>
+            <hidden><![CDATA[0]]></hidden>
+            <labelColor><![CDATA[{0.921431,0.921453,0.921441,0.754655,sRGBColorSpace}]]></labelColor>
+            <uid><![CDATA[5C4FDF2B-5A61-40CD-B626-3583D76A760A]]></uid>
         </SQLField>
         <SQLField>
             <name><![CDATA[accordingToID]]></name>

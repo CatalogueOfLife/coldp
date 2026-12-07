@@ -1176,8 +1176,8 @@
         <name><![CDATA[SpeciesInteraction]]></name>
         <schema><![CDATA[]]></schema>
         <location>
-            <x>1139.00</x>
-            <y>1251.00</y>
+            <x>1140.00</x>
+            <y>1273.00</y>
         </location>
         <size>
             <width>221.00</width>
@@ -1412,7 +1412,7 @@
         <schema><![CDATA[]]></schema>
         <location>
             <x>635.00</x>
-            <y>1084.00</y>
+            <y>1104.00</y>
         </location>
         <size>
             <width>193.00</width>
@@ -2067,7 +2067,7 @@
         </location>
         <size>
             <width>239.00</width>
-            <height>780.00</height>
+            <height>800.00</height>
         </size>
         <zorder>4</zorder>
         <SQLField>
@@ -2273,6 +2273,12 @@
             <uid><![CDATA[D1AC0C9C-9DB1-4477-AD38-F7D0252A1368]]></uid>
         </SQLField>
         <SQLField>
+            <name><![CDATA[type]]></name>
+            <type><![CDATA[ENUM]]></type>
+            <hidden><![CDATA[0]]></hidden>
+            <uid><![CDATA[53B5176C-A05C-4952-A78C-87754DFBF558]]></uid>
+        </SQLField>
+        <SQLField>
             <name><![CDATA[status]]></name>
             <type><![CDATA[ENUM]]></type>
             <hidden><![CDATA[0]]></hidden>
@@ -2386,11 +2392,11 @@
         <SourceSidebarWidth><![CDATA[0.000000]]></SourceSidebarWidth>
         <SQLEditorFileFormatVersion><![CDATA[3.1]]></SQLEditorFileFormatVersion>
         <uid><![CDATA[F21D303A-981D-49AD-919E-C97DB3C34ECE]]></uid>
-        <windowHeight><![CDATA[1043.000000]]></windowHeight>
-        <windowLocationX><![CDATA[31.000000]]></windowLocationX>
-        <windowLocationY><![CDATA[12.000000]]></windowLocationY>
-        <windowScrollOrigin><![CDATA[{0, 530.5}]]></windowScrollOrigin>
-        <windowWidth><![CDATA[1840.000000]]></windowWidth>
+        <windowHeight><![CDATA[991.000000]]></windowHeight>
+        <windowLocationX><![CDATA[1920.000000]]></windowLocationX>
+        <windowLocationY><![CDATA[11.000000]]></windowLocationY>
+        <windowScrollOrigin><![CDATA[{0, 360.5}]]></windowScrollOrigin>
+        <windowWidth><![CDATA[1728.000000]]></windowWidth>
     </SQLDocumentInfo>
     <AllowsIndexRenamingOnInsert><![CDATA[1]]></AllowsIndexRenamingOnInsert>
     <containerName><![CDATA[model controller orginal container]]></containerName>

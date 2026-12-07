@@ -109,6 +109,15 @@ CREATE TYPE NAMEPART AS ENUM (
   'INFRASPECIFIC'
 );
 
+CREATE TYPE NAMETYPE AS ENUM (
+  'SCIENTIFIC',
+  'INFORMAL',
+  'FORMULA',
+  'PLACEHOLDER',
+  'IDENTIFIER',
+  'OTHER'
+);
+
 CREATE TYPE NOMCODE AS ENUM (
   'BACTERIAL',
   'BOTANICAL',
@@ -504,6 +513,7 @@ CREATE TABLE name_usage (
   etymology TEXT,
   code NOMCODE,
   name_status NOMSTATUS,
+  name_type NAMETYPE,
   according_to_id TEXT REFERENCES reference,
   according_to_page TEXT,
   according_to_page_link TEXT,

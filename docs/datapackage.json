@@ -1748,6 +1748,23 @@
             }
           },
           {
+            "name": "type",
+            "type": "string",
+            "format": "default",
+            "title": "type",
+            "description": "The type of the name, if known. Names are parsed by default, which only scientific and informal names can be. A name declared to be other, identifier, formula or placeholder is not parsed, but kept as given, e.g. an informal label like Large mammal that would otherwise be read as a species.",
+            "constraints": {
+              "enum": [
+                "scientific",
+                "informal",
+                "formula",
+                "placeholder",
+                "identifier",
+                "other"
+              ]
+            }
+          },
+          {
             "name": "referenceID",
             "type": "string",
             "format": "default",
@@ -3168,6 +3185,23 @@
                 "manuscript",
                 "chresonym",
                 "orthographic variant"
+              ]
+            }
+          },
+          {
+            "name": "nameType",
+            "type": "string",
+            "format": "default",
+            "title": "nameType",
+            "description": "The type of the name, if known. Names are parsed by default, which only scientific and informal names can be. A name declared to be other, identifier, formula or placeholder is not parsed, but kept as given, e.g. an informal label like Large mammal that would otherwise be read as a species.",
+            "constraints": {
+              "enum": [
+                "scientific",
+                "informal",
+                "formula",
+                "placeholder",
+                "identifier",
+                "other"
               ]
             }
           },

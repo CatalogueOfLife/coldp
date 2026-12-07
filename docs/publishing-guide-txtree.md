@@ -30,6 +30,7 @@ The following keys do use verbatim values without underscore decoding:
  - **CHRONO**: A geochronological time range for the earliest-latest appearance of the taxon. The range is delimited by a hyphen, e.g. `CHRONO=Jurassic-Cretaceous`
  - **CODE**: [nomenclatural code](/docs/README.md#code) of the name: ```CODE=zoology```
  - **NOM**: [nomenclatural status](/docs/README.md#status) of the name, e.g. ```NOM=nom.cons.```
+ - **NT**: the [name type](/docs/README.md#type) of the name. Only needed for names that must not be parsed, e.g. informal labels: ```Large mammal [unranked] {NT=other}```. Not inherited by descendants.
  - **TYPE**: Type species or genus name, e.g. ```TYPE=Aster_amellus```
  - **TM**: [Type material](/docs/README.md#typematerial) for the name as typeStatus:specimenCitation, multi value concatenated by '|' . Remember to replace spaces with underscores: ```TM=holotype:Montana;CM_9380```
  - **EST**: Species estimate. Can be just a number for living species estimate, prefixed with the dagger symbol for extinct estimates or both: ```EST=45000,†340```

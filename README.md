@@ -273,9 +273,9 @@ Required scientific name excluding the authorship
 Authorship of the scientificName
 
 #### rank
-type: [rank enum](http://api.checklistbank.org/vocab/rank)
+type: [rank enum](https://www.checklistbank.org/vocabulary/rank)
 
-The rank of the name preferably given in case insensitive english. The recommended vocabulary is included in [rank_enum](http://api.checklistbank.org/vocab/rank).
+The rank of the name preferably given in case insensitive english. The recommended vocabulary is included in [rank_enum](https://www.checklistbank.org/vocabulary/rank).
 
 #### uninomial
 The single-word name of generic or higher rank names.
@@ -380,12 +380,22 @@ The year given in the authorship for the original combination normally found in 
 
 
 #### code
-type: [code enum](http://api.checklistbank.org/vocab/nomCode)
+type: [code enum](https://www.checklistbank.org/vocabulary/nomCode)
 
 The nomenclatural code the name falls under.
 
+#### type
+type: [nameType enum](https://www.checklistbank.org/vocabulary/nameType)
+
+The syntactic type of the name, if known. Not all names follow the nomenclatural codes and in order to share other names the name type should be used. 
+A name declared to be `other`, `identifier`, `formula` or `placeholder` should not be parsed, but kept as given,
+e.g. an informal label like *Large mammal* that would otherwise be read as a species.
+Contrary `scientific` and `informal` names should fit the structured approach above.
+
+*added in v2*
+
 #### status
-type: [nomStatus enum](http://api.checklistbank.org/vocab/nomStatus)
+type: [nomStatus enum](https://www.checklistbank.org/vocabulary/nomStatus)
 
 The broad nomenclatural status of the name.
 For the exact status note, e.g. *nomen nudum*, the remarks field should additionally be used
@@ -410,7 +420,7 @@ A URL to the exact page where the name was published.
 If the description spans multiple pages, the link to the first page should be given.
 
 #### gender
-type: [gender enum](http://api.checklistbank.org/vocab/gender)
+type: [gender enum](https://www.checklistbank.org/vocabulary/gender)
 
 Gender of the name, i.e. the genus in case of bi/trinomials.
 Values for the gender field should be one of `masculine`, `feminine` or `neuter`.
@@ -559,7 +569,7 @@ Refers to an existing Name.ID or NameUsage.ID within this data package.
 Optional identifier for the source this record came from as listed in the [metadata.yaml](metadata.yaml)
 
 #### type
-type: [enum](http://api.checklistbank.org/vocab/nomreltype)
+type: [enum](https://www.checklistbank.org/vocabulary/nomreltype)
 
 The kind of directed nomenclatural relation.
 
@@ -611,7 +621,7 @@ The citation is ideally given in the verbatim form as it was used in the origina
 If atomized fields below are given a citation is not needed. Otherwise it is required.
 
 #### status
-type: [type status enum](http://api.checklistbank.org/vocab/typeStatus)
+type: [type status enum](https://www.checklistbank.org/vocabulary/typeStatus)
 The status of the type material, e.g. holotype
 
 In case multiple names have been linked to the specimen through concatenated values in nameID,
@@ -767,21 +777,21 @@ type: [boolean](https://frictionlessdata.io/specs/table-schema/#boolean)
 Nullable flag indicating that the taxon is extinct (true) or extant (false). This includes species that died out recently.
 
 #### temporalRangeStart
-type: [enum](http://api.checklistbank.org/vocab/geotime)
+type: [enum](https://www.checklistbank.org/vocabulary/geotime)
 
 Earliest appearance of the taxon in the geological time scale.
 Recommended values are geochronological names from the official [International Commission on Stratigraphy (ICS)](https://stratigraphy.org/chart)
 or million years before present, given with the unit `Ma` after the number, e.g. `17.4 Ma`.
 
 #### temporalRangeEnd
-type: [enum](http://api.checklistbank.org/vocab/geotime)
+type: [enum](https://www.checklistbank.org/vocabulary/geotime)
 
 Latest appearance of the taxon in the geological time scale.
 Recommended values are geochronological names from the official [International Commission on Stratigraphy (ICS)](https://stratigraphy.org/chart)
 or million years before present, given with the unit `Ma` after the number, e.g. `17.4 Ma`.
 
 #### environment
-type: [enum[]](http://api.checklistbank.org/vocab/environment)
+type: [enum[]](https://www.checklistbank.org/vocabulary/environment)
 A comma delimited list of environments this taxon is known to exist in.
 
 #### species
@@ -911,7 +921,7 @@ If the treatment spans multiple pages, the link to the first page should be give
 *added in v1.1*
 
 #### status
-type: [enum](http://api.checklistbank.org/vocab/taxonomicstatus)
+type: [enum](https://www.checklistbank.org/vocabulary/taxonomicstatus)
 
 The kind of synonym. One of *synonym*, *ambiguous synonym* or *misapplied*.
 Defaults to *synonym*.
@@ -957,6 +967,7 @@ Therefore the following properties deviate slightly from their usage in their cl
             A provisional taxon should be listed as `provisionally accepted`. 
             Unresolved names which are neither accepted nor synonyms can be listed with status=`bare name` in which case only the Name properties are relevant. This corresponds to a lone Name record without a Taxon or Synonym record.
  - **nameStatus**: corresponds to the nomenclatural name status otherwise given in Name.status.
+ - **nameType**: corresponds to the name type otherwise given in Name.type.
  - **nameRemarks**: corresponds to the nomenclatural name remarks otherwise given in Name.remarks.
  - **genus**: is the taxonomic classification of a name usage and corresponds to Taxon.genus. For synonyms it often is not the same as the genus part of the name
  - **genericName**: corresponds to the genus field of a name and represents the atomized genus of a scientificName.
@@ -1035,7 +1046,7 @@ The object this taxon relates to.
 Optional identifier for the source this record came from as listed in the [metadata.yaml](metadata.yaml)
 
 #### type
-type: [enum](http://api.checklistbank.org/vocab/TaxonConceptRelType)
+type: [enum](https://www.checklistbank.org/vocabulary/TaxonConceptRelType)
 The kind of directed RCC5 relation that specifies how the two taxon concepts are related.
 
 #### referenceID
@@ -1077,7 +1088,7 @@ It is mutually exclusive with relatedTaxonID and if given no relatedTaxonID shou
 The relatedTaxonScientificName can be used to document species interactions without the need to have full blown name and taxon records.
 
 #### type
-type: [enum](http://api.checklistbank.org/vocab/SpeciesInteractionType)
+type: [enum](https://www.checklistbank.org/vocabulary/SpeciesInteractionType)
 
 The kind of directed species interaction. Each interaction exists also in reverse to allow the alternative relatedTaxonScientificName field to be used.
 Species interaction types are heavily inspired by https://www.globalbioticinteractions.org and the OBO Relation Ontology http://www.ontobee.org/ontology/RO 
@@ -1117,7 +1128,7 @@ type: [integer]
 The estimated number of species.
 
 #### type
-type: [enum](http://api.checklistbank.org/vocab/estimatetype)
+type: [enum](https://www.checklistbank.org/vocabulary/estimatetype)
 The exact kind of estimation, e.g. number of described living species or total estimated species including yet to be described organisms.
 If none is given the type defaults to described 'species living'.
 
@@ -1484,7 +1495,7 @@ The value provides a human label for the area specified by areaID.
 Free text values can be provided here when the gazetteer is set to `TEXT`.
 
 #### gazetteer
-type: [enum](http://api.checklistbank.org/vocab/gazetteer)
+type: [enum](https://www.checklistbank.org/vocabulary/gazetteer)
 
 The geographic gazetteer the area is defined in.
 If none is given defaults to free `TEXT`.
@@ -1492,14 +1503,14 @@ If none is given defaults to free `TEXT`.
 #### establishmentMeans
 type: string
 Statement about whether the taxon has been introduced to the given area and time through the direct or indirect activity of modern humans.
-Use of the [establishmentMeans vocabulary](http://api.checklistbank.org/vocab/establishmentmeans) is strongly recommended.
+Use of the [establishmentMeans vocabulary](https://www.checklistbank.org/vocabulary/establishmentmeans) is strongly recommended.
 
 *added in v1.2*
 
 #### degreeOfEstablishment
 type: string
 The degree to which the taxon survives, reproduces, and expands its range at the given area and time.
-Use of the [degreeOfEstablishment vocabulary](http://api.checklistbank.org/vocab/degreeofestablishment) is strongly recommended.
+Use of the [degreeOfEstablishment vocabulary](https://www.checklistbank.org/vocabulary/degreeofestablishment) is strongly recommended.
 
 *added in v1.2*
 
@@ -1511,7 +1522,7 @@ The process by which the taxon came to be in the given area at the given time.
 #### threatStatus
 type: string
 Threat status of a species as defined by IUCN.
-Use of the [threatStatus vocabulary](http://api.checklistbank.org/vocab/threatstatus) is strongly recommended.
+Use of the [threatStatus vocabulary](https://www.checklistbank.org/vocabulary/threatstatus) is strongly recommended.
 
 *added in v1.2*
 
@@ -1525,7 +1536,7 @@ For the same area and taxon there could therefore be several records with differ
 *added in v1.2*
 
 #### season
-type: [enum](http://api.checklistbank.org/vocab/season)
+type: [enum](https://www.checklistbank.org/vocabulary/season)
 Optional restriction of the distribution record to some season.
 
 *added in v1.2*
@@ -1582,7 +1593,7 @@ Date the media item was recorded.
 Author of the media item.
 
 #### license
-type: [license](http://api.checklistbank.org/vocab/license) 
+type: [license](https://www.checklistbank.org/vocabulary/license) 
 
 #### link
 Optional webpage from the source this media item is shown on.
@@ -1636,7 +1647,7 @@ Country this vernacular name is used in given as an ISO 3166-2 letter code.
 Optional area describing the geographic use of the vernacular name in free text within the given country.
 
 #### sex
-type: [enum](http://api.checklistbank.org/vocab/sex)
+type: [enum](https://www.checklistbank.org/vocabulary/sex)
 
 Optional sex of the organism this vernacular name is restricted to.
 

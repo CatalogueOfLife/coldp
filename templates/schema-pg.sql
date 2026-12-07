@@ -99,6 +99,7 @@ CREATE TABLE name_usage (
   etymology TEXT,
   code TEXT,
   name_status TEXT,
+  name_type TEXT,
   according_to_id TEXT REFERENCES reference,
   according_to_page TEXT,
   according_to_page_link TEXT,
